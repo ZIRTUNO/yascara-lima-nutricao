@@ -32,9 +32,9 @@ Ao alterar a navegação, confira no celular se o menu abre, se cada link leva �
 
 | Papel | Responsável |
 | --- | --- |
-| Desenvolvimento | Pedro Paiva Mautone Campos · [@Pedrowtst](https://github.com/Pedrowtst) |
+| Desenvolvimento | [Pedro Paiva Mautone Campos](https://github.com/Pedrowtst) |
 | Publicação do repositório | [Zirtuno](https://github.com/ZIRTUNO) |
-| Cliente / nutricionista | Yáscara Lima · [@yascaralima](https://www.instagram.com/yascaralima/) |
+| Cliente / nutricionista | [Yáscara Lima](https://www.instagram.com/yascaralima/) |
 
 ## Uso da marca e das imagens
 
